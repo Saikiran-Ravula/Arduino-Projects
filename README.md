@@ -151,5 +151,5 @@ Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for details.
 ## Author
 
 **Ravula Sai Kiran** — Robotics & AI Analyst at **Edueme Research Labs Pvt. Ltd.**  
-- **GitHub:** [@RavulaSaikiran-lab](https://github.com/RavulaSaikiran-lab)
+- **GitHub:** [@Saikiran-Ravula](https://github.com/Saikiran-Ravula)
 - **Email:** saikiranravula98@gmail.com
